@@ -1,4 +1,4 @@
-¡Le damos la bienvenida a la wiki de **demog-mx **! Éste es el repositorio de [PADeCI](https://twitter.com/PADeCI1) sobre los datos  demográficos de México (demog-mx). Aquí se provee documentación más detallada sobre los siguientes temas: 
+¡Le damos la bienvenida a la wiki de **demog-mx**! Éste es el repositorio de [PADeCI](https://twitter.com/PADeCI1) sobre los datos  demográficos de México (demog-mx). Aquí se provee documentación más detallada sobre los siguientes temas: 
 
 ## Índice de la wiki
 **Wiki**
