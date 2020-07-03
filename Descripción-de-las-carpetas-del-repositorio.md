@@ -1,6 +1,6 @@
 Los diferentes archivos que conforman el repositorio se han organizado de tal manera que queden clasificados en carpetas. A continuación, se provee una descripción general de las mismas para facilitar la navegación del repositorio.
 
-**1. R:** En esta carpeta se ubica un archivo de código en R en el cual se crean dos funciones necesarias para la limpieza y el modelaje de datos.  
+**1. R:** En esta carpeta se ubica un archivo de código en R en el cual se crean las funciones necesarias para la limpieza y la modelación  de datos.  
 
 **2. analysis:** En la carpeta de análisis se encuentran los archivos de código en R que se encargan de la limpieza de datos, las proyecciones demográficas, la creación del modelo y la verificación de que los datos sean consistentes entre sí y con las cifras oficiales. Los códigos incluyen:
 - Limpieza a nivel municipal 
@@ -16,10 +16,9 @@ Los diferentes archivos que conforman el repositorio se han organizado de tal ma
   - Número de nacimientos 
   - Número de muertes 
   
-- Niveles para desagregado 
-  - Estatal (incluye datos nacionales) 
+- Niveles de desagregación
+  - Estatal (incluye datos nacionales y de la Zona Metropolitana del Valle de México ) 
   - Municipal 
-  - Zona Metropolitana del Valle de México (ZMVM) 
   
 - Variables de caracterísitcas personales 
   - Género 
